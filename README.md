@@ -1,12 +1,12 @@
 # Lightweight Two-Stage DDoS Detection and Path-Aware Mitigation Using OpenFlow Traffic Statistics in SDN
 
-Final project mata kuliah Software Defined Networking, Magister Teknologi Informasi,
+Final project mata kuliah Infrastruktur Teknologi & Informasi, Magister Teknologi Informasi,
 UPN "Veteran" Jawa Timur.
 
 Muchammad Basroil Billah, Niken Febrinikmah Siharta
 
 Paper: [PDF](paper/Paper_SDN_DDoS_IEEE_final.pdf) · [DOCX](paper/Paper_SDN_DDoS_IEEE_final.docx)<br>
-Proposal: [PDF](proposal/MTI_SDN_Proposal_Penelitian_26066020003_Muchammad_Basroil_Billah.pdf)
+Proposal: [PDF](proposal/MTI_ITI_Proposal_Penelitian_26066020003_Muchammad_Basroil_Billah.pdf) · [DOCX](proposal/MTI_ITI_Proposal_Penelitian_26066020003_Muchammad_Basroil_Billah.docx)
 
 ## Ringkasan
 
