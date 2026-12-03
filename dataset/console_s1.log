@@ -1,0 +1,200 @@
+============================================================
+ MULAI matriks: 19 run, SEEDS=1
+ Perkiraan durasi: ~1 jam 16 menit
+ Waktu mulai: 2026-10-06T14:00:13+00:00
+============================================================
+
+>>> [1/19] 14:00:13  S1_B_r1  (baseline S1 )  sisa ~72 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.78
+      attack  rtt=108.1  reply=59/60
+      attack  0.4
+
+>>> [2/19] 14:03:34  S1_P_r1  (proposed S1 )  sisa ~68 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.81
+      attack  rtt=130.9  reply=58/60
+      attack  0.3
+
+>>> [3/19] 14:06:59  S2_B_r1  (baseline S2 )  sisa ~64 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.40
+      attack  rtt=114.4  reply=56/60
+      attack  0.4
+
+>>> [4/19] 14:10:23  S2_P_r1  (proposed S2 )  sisa ~60 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.71
+      attack  rtt=114.4  reply=58/60
+      attack  0.3
+
+>>> [5/19] 14:13:47  S3A_B_r1  (baseline S3A )  sisa ~56 menit
+      alarm         3.12
+      mitigate      3.12
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.76
+      attack  rtt=97.4  reply=60/60
+      attack  0.4
+
+>>> [6/19] 14:17:10  S3A_P_r1  (proposed S3A )  sisa ~52 menit
+      alarm         5.36
+      mitigate      5.36
+      reroute       5.36
+      release       62.78
+      false alarm sebelum serangan: 0
+      attack  12.53
+      attack  rtt=42.0  reply=58/60
+      attack  0.8
+
+>>> [7/19] 14:20:34  S3A_NS_r1  (proposed S3A NO_STAGE2=1)  sisa ~48 menit
+      alarm         2.31
+      mitigate      2.31
+      reroute       2.31
+      release       62.59
+      false alarm sebelum serangan: 0
+      attack  0.16
+      attack  rtt=18.7  reply=60/60
+      attack  0.6
+
+>>> [8/19] 14:24:01  S3A_FP_r1  (proposed S3A FIXED_POLL=1)  sisa ~44 menit
+      alarm         4.55
+      mitigate      4.55
+      reroute       4.55
+      release       63.70
+      false alarm sebelum serangan: 0
+      attack  13.41
+      attack  rtt=38.2  reply=58/60
+      attack  0.4
+
+>>> [9/19] 14:27:24  S3A_NR_r1  (proposed S3A NO_REROUTE=1)  sisa ~40 menit
+      alarm         5.22
+      mitigate      5.22
+      reroute       -
+      release       61.54
+      false alarm sebelum serangan: 0
+      attack  4.64
+      attack  rtt=68.7  reply=60/60
+      attack  0.5
+
+>>> [10/19] 14:30:44  S3B_B_r1  (baseline S3B )  sisa ~36 menit
+      alarm         3.38
+      mitigate      3.38
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.74
+      attack  rtt=96.2  reply=58/60
+      attack  0.3
+
+>>> [11/19] 14:34:11  S3B_P_r1  (proposed S3B )  sisa ~32 menit
+      alarm         4.50
+      mitigate      4.50
+      reroute       4.50
+      release       62.74
+      false alarm sebelum serangan: 0
+      attack  13.47
+      attack  rtt=31.9  reply=58/60
+      attack  0.5
+
+>>> [12/19] 14:37:36  S3B_NS_r1  (proposed S3B NO_STAGE2=1)  sisa ~28 menit
+      alarm         3.92
+      mitigate      3.92
+      reroute       3.92
+      release       62.16
+      false alarm sebelum serangan: 0
+      attack  0.42
+      attack  rtt=18.9  reply=60/60
+      attack  0.5
+
+>>> [13/19] 14:40:59  S3B_FP_r1  (proposed S3B FIXED_POLL=1)  sisa ~24 menit
+      alarm         3.40
+      mitigate      3.40
+      reroute       3.40
+      release       63.51
+      false alarm sebelum serangan: 0
+      attack  14.14
+      attack  rtt=33.2  reply=59/60
+      attack  0.4
+
+>>> [14/19] 14:44:23  S3B_NR_r1  (proposed S3B NO_REROUTE=1)  sisa ~20 menit
+      alarm         4.89
+      mitigate      4.90
+      reroute       -
+      release       61.96
+      false alarm sebelum serangan: 0
+      attack  4.64
+      attack  rtt=59.6  reply=59/60
+      attack  0.4
+
+>>> [15/19] 14:47:46  S3C_B_r1  (baseline S3C )  sisa ~16 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.48
+      attack  rtt=40.8  reply=58/60
+      attack  91.7
+
+>>> [16/19] 14:51:11  S3C_P_r1  (proposed S3C )  sisa ~12 menit
+      alarm         3.75
+      mitigate      3.75
+      reroute       3.75
+      release       61.83
+      false alarm sebelum serangan: 0
+      attack  13.69
+      attack  rtt=34.8  reply=60/60
+      attack  0.5
+
+>>> [17/19] 14:54:35  S3C_NS_r1  (proposed S3C NO_STAGE2=1)  sisa ~8 menit
+      alarm         3.60
+      mitigate      3.60
+      reroute       3.60
+      release       63.49
+      false alarm sebelum serangan: 0
+      attack  0.68
+      attack  rtt=15.8  reply=58/60
+      attack  0.5
+
+>>> [18/19] 14:58:00  S3C_FP_r1  (proposed S3C FIXED_POLL=1)  sisa ~4 menit
+      alarm         3.83
+      mitigate      3.84
+      reroute       3.84
+      release       63.97
+      false alarm sebelum serangan: 0
+      attack  13.43
+      attack  rtt=37.6  reply=60/60
+      attack  0.4
+
+>>> [19/19] 15:01:22  S3C_NR_r1  (proposed S3C NO_REROUTE=1)  sisa ~0 menit
+      alarm         3.69
+      mitigate      3.69
+      reroute       -
+      release       62.72
+      false alarm sebelum serangan: 0
+      attack  4.66
+      attack  rtt=64.9  reply=59/60
+      attack  0.5
+
+============================================================
+ SELESAI. Berhasil: 19/19   Durasi: 1j 4m
+ Semua hasil ada di: /home/gns3/sdn_results/<run_id>/
+============================================================

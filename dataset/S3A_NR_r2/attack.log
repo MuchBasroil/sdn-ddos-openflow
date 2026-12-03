@@ -1,0 +1,5 @@
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=23193 win=0 rtt=68.9 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=23197 win=0 rtt=70.3 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=23200 win=0 rtt=73.4 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=23202 win=0 rtt=73.3 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=23206 win=0 rtt=68.7 ms

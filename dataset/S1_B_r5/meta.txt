@@ -1,0 +1,13 @@
+run_id=S1_B_r5
+method=baseline
+scenario=S1
+extra_env=
+total_s=180
+attack_start_s=80
+attack_dur_s=30
+t0_epoch=1791318383
+attack_epoch=1791318463.841773740
+client=10.0.0.1 attacker=10.0.0.2 victim=10.0.0.3
+ryu_container=GNS3.Ryu.e28eb18b-07a9-494a-83c8-e0ee11898d50
+ryu_pid=151411
+finished=2026-10-06T20:29:26+00:00

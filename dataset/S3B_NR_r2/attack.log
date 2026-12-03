@@ -1,0 +1,5 @@
+--- 10.0.0.3 hping statistic ---
+22919 packets transmitted, 35 packets received, 100% packet loss
+round-trip min/avg/max = 36.8/66.3/89.2 ms
+               name=UNKNOWN
+status=0 port=23845 seq=22172

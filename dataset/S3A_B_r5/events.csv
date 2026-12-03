@@ -1,0 +1,4 @@
+epoch,t,event,src,dst,value,note
+1791319178.632,0.000,start,,,,method=baseline no_stage2=0 fixed_poll=0 no_reroute=0
+1791319274.924,96.292,alarm,10.0.0.2,10.0.0.3,758.8,proto=6 dport=80
+1791319274.924,96.292,mitigate,10.0.0.2,10.0.0.3,drop,

@@ -1,0 +1,13 @@
+run_id=S2_P_r1
+method=proposed
+scenario=S2
+extra_env=
+total_s=180
+attack_start_s=80
+attack_dur_s=30
+t0_epoch=1791295838
+attack_epoch=1791295920.790008947
+client=10.0.0.1 attacker=10.0.0.2 victim=10.0.0.3
+ryu_container=GNS3.Ryu.e28eb18b-07a9-494a-83c8-e0ee11898d50
+ryu_pid=19352
+finished=2026-10-06T14:13:43+00:00

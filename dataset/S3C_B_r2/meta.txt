@@ -1,0 +1,13 @@
+run_id=S3C_B_r2
+method=baseline
+scenario=S3C
+extra_env=
+total_s=180
+attack_start_s=80
+attack_dur_s=30
+t0_epoch=1791309697
+attack_epoch=1791309778.676314338
+client=10.0.0.1 attacker=10.0.0.2 victim=10.0.0.3
+ryu_container=GNS3.Ryu.e28eb18b-07a9-494a-83c8-e0ee11898d50
+ryu_pid=44512
+finished=2026-10-06T18:04:41+00:00

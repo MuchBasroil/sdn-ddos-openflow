@@ -1,0 +1,8 @@
+epoch,t,event,src,dst,value,note
+1791310495.935,0.000,start,,,,method=proposed no_stage2=0 fixed_poll=0 no_reroute=1
+1791310591.201,95.267,poll_interval,,,1.0,
+1791310592.201,96.267,alarm,,10.0.0.3,1173.5,thr=502.5
+1791310592.202,96.267,confirm,10.0.0.2,10.0.0.3,781.7,size=54.0
+1791310592.202,96.268,mitigate,10.0.0.2,10.0.0.3,meter_100kbps,
+1791310650.261,154.327,release,10.0.0.2,10.0.0.3,,
+1791310650.262,154.327,poll_interval,,,5.0,

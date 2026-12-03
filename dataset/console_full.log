@@ -1,0 +1,789 @@
+============================================================
+ MULAI matriks: 95 run, SEEDS=5
+ Perkiraan durasi: ~6 jam 20 menit
+ Waktu mulai: 2026-10-06T17:14:06+00:00
+============================================================
+[1/95] LEWATI (sudah ada): S1_B_r1
+[2/95] LEWATI (sudah ada): S1_P_r1
+[3/95] LEWATI (sudah ada): S2_B_r1
+[4/95] LEWATI (sudah ada): S2_P_r1
+[5/95] LEWATI (sudah ada): S3A_B_r1
+[6/95] LEWATI (sudah ada): S3A_P_r1
+[7/95] LEWATI (sudah ada): S3A_NS_r1
+[8/95] LEWATI (sudah ada): S3A_FP_r1
+[9/95] LEWATI (sudah ada): S3A_NR_r1
+[10/95] LEWATI (sudah ada): S3B_B_r1
+[11/95] LEWATI (sudah ada): S3B_P_r1
+[12/95] LEWATI (sudah ada): S3B_NS_r1
+[13/95] LEWATI (sudah ada): S3B_FP_r1
+[14/95] LEWATI (sudah ada): S3B_NR_r1
+[15/95] LEWATI (sudah ada): S3C_B_r1
+[16/95] LEWATI (sudah ada): S3C_P_r1
+[17/95] LEWATI (sudah ada): S3C_NS_r1
+[18/95] LEWATI (sudah ada): S3C_FP_r1
+[19/95] LEWATI (sudah ada): S3C_NR_r1
+
+>>> [20/95] 17:14:07  S1_B_r2  (baseline S1 )  sisa ~300 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.76
+      attack  rtt=106.2  reply=61/60
+      attack  0.4
+
+>>> [21/95] 17:17:31  S1_P_r2  (proposed S1 )  sisa ~296 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.81
+      attack  rtt=107.5  reply=59/60
+      attack  0.3
+
+>>> [22/95] 17:20:54  S2_B_r2  (baseline S2 )  sisa ~292 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.55
+      attack  rtt=113.1  reply=60/60
+      attack  0.3
+
+>>> [23/95] 17:24:15  S2_P_r2  (proposed S2 )  sisa ~288 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.73
+      attack  rtt=111.9  reply=57/60
+      attack  0.3
+
+>>> [24/95] 17:27:37  S3A_B_r2  (baseline S3A )  sisa ~284 menit
+      alarm         2.93
+      mitigate      2.93
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.80
+      attack  rtt=98.3  reply=56/60
+      attack  0.4
+
+>>> [25/95] 17:31:00  S3A_P_r2  (proposed S3A )  sisa ~280 menit
+      alarm         2.58
+      mitigate      2.59
+      reroute       2.59
+      release       61.68
+      false alarm sebelum serangan: 0
+      attack  14.23
+      attack  rtt=35.9  reply=60/60
+      attack  0.4
+
+>>> [26/95] 17:34:24  S3A_NS_r2  (proposed S3A NO_STAGE2=1)  sisa ~276 menit
+      alarm         3.90
+      mitigate      3.90
+      reroute       3.90
+      release       61.96
+      false alarm sebelum serangan: 0
+      attack  1.36
+      attack  rtt=16.4  reply=60/60
+      attack  0.5
+
+>>> [27/95] 17:37:46  S3A_FP_r2  (proposed S3A FIXED_POLL=1)  sisa ~272 menit
+      alarm         2.97
+      mitigate      2.97
+      reroute       2.97
+      release       63.05
+      false alarm sebelum serangan: 0
+      attack  13.55
+      attack  rtt=35.1  reply=60/60
+      attack  0.4
+
+>>> [28/95] 17:41:09  S3A_NR_r2  (proposed S3A NO_REROUTE=1)  sisa ~268 menit
+      alarm         5.19
+      mitigate      5.19
+      reroute       -
+      release       63.24
+      false alarm sebelum serangan: 0
+      attack  4.69
+      attack  rtt=93.6  reply=57/60
+      attack  0.4
+
+>>> [29/95] 17:44:31  S3B_B_r2  (baseline S3B )  sisa ~264 menit
+      alarm         2.14
+      mitigate      2.14
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.78
+      attack  rtt=99.9  reply=58/60
+      attack  0.3
+
+>>> [30/95] 17:47:54  S3B_P_r2  (proposed S3B )  sisa ~260 menit
+      alarm         4.90
+      mitigate      4.90
+      reroute       4.90
+      release       61.99
+      false alarm sebelum serangan: 0
+      attack  13.00
+      attack  rtt=32.1  reply=58/60
+      attack  0.4
+
+>>> [31/95] 17:51:15  S3B_NS_r2  (proposed S3B NO_STAGE2=1)  sisa ~256 menit
+      alarm         4.88
+      mitigate      4.89
+      reroute       4.89
+      release       61.94
+      false alarm sebelum serangan: 0
+      attack  1.51
+      attack  rtt=17.7  reply=60/60
+      attack  0.5
+
+>>> [32/95] 17:54:35  S3B_FP_r2  (proposed S3B FIXED_POLL=1)  sisa ~252 menit
+      alarm         3.93
+      mitigate      3.93
+      reroute       3.93
+      release       64.03
+      false alarm sebelum serangan: 0
+      attack  13.97
+      attack  rtt=34.2  reply=59/60
+      attack  0.4
+
+>>> [33/95] 17:57:59  S3B_NR_r2  (proposed S3B NO_REROUTE=1)  sisa ~248 menit
+      alarm         3.87
+      mitigate      3.87
+      reroute       -
+      release       61.92
+      false alarm sebelum serangan: 0
+      attack  4.64
+      attack  rtt=60.2  reply=59/60
+      attack  0.4
+
+>>> [34/95] 18:01:22  S3C_B_r2  (baseline S3C )  sisa ~244 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.48
+      attack  rtt=39.9  reply=57/60
+      attack  89.6
+
+>>> [35/95] 18:04:44  S3C_P_r2  (proposed S3C )  sisa ~240 menit
+      alarm         3.66
+      mitigate      3.66
+      reroute       3.66
+      release       61.75
+      false alarm sebelum serangan: 0
+      attack  14.04
+      attack  rtt=34.1  reply=59/60
+      attack  0.4
+
+>>> [36/95] 18:08:06  S3C_NS_r2  (proposed S3C NO_STAGE2=1)  sisa ~236 menit
+      alarm         4.89
+      mitigate      4.89
+      reroute       4.89
+      release       62.92
+      false alarm sebelum serangan: 0
+      attack  1.51
+      attack  rtt=17.7  reply=58/60
+      attack  0.4
+
+>>> [37/95] 18:11:28  S3C_FP_r2  (proposed S3C FIXED_POLL=1)  sisa ~232 menit
+      alarm         2.92
+      mitigate      2.92
+      reroute       2.92
+      release       64.16
+      false alarm sebelum serangan: 0
+      attack  14.25
+      attack  rtt=32.8  reply=58/60
+      attack  0.4
+
+>>> [38/95] 18:14:52  S3C_NR_r2  (proposed S3C NO_REROUTE=1)  sisa ~228 menit
+      alarm         3.89
+      mitigate      3.89
+      reroute       -
+      release       61.95
+      false alarm sebelum serangan: 0
+      attack  4.69
+      attack  rtt=65.9  reply=58/60
+      attack  0.4
+
+>>> [39/95] 18:18:14  S1_B_r3  (baseline S1 )  sisa ~224 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.74
+      attack  rtt=108.3  reply=60/60
+      attack  0.4
+
+>>> [40/95] 18:21:35  S1_P_r3  (proposed S1 )  sisa ~220 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.76
+      attack  rtt=108.6  reply=59/60
+      attack  0.3
+
+>>> [41/95] 18:24:56  S2_B_r3  (baseline S2 )  sisa ~216 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.66
+      attack  rtt=109.8  reply=60/60
+      attack  0.4
+
+>>> [42/95] 18:28:19  S2_P_r3  (proposed S2 )  sisa ~212 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.45
+      attack  rtt=111.6  reply=59/60
+      attack  0.3
+
+>>> [43/95] 18:31:40  S3A_B_r3  (baseline S3A )  sisa ~208 menit
+      alarm         4.12
+      mitigate      4.12
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.78
+      attack  rtt=97.6  reply=59/60
+      attack  0.4
+
+>>> [44/95] 18:35:03  S3A_P_r3  (proposed S3A )  sisa ~204 menit
+      alarm         4.93
+      mitigate      4.93
+      reroute       4.93
+      release       62.04
+      false alarm sebelum serangan: 0
+      attack  12.86
+      attack  rtt=34.9  reply=57/60
+      attack  0.5
+
+>>> [45/95] 18:38:24  S3A_NS_r3  (proposed S3A NO_STAGE2=1)  sisa ~200 menit
+      alarm         4.95
+      mitigate      4.97
+      reroute       4.96
+      release       61.15
+      false alarm sebelum serangan: 0
+      attack  0.89
+      attack  rtt=42.1  reply=60/60
+      attack  0.7
+
+>>> [46/95] 18:41:45  S3A_FP_r3  (proposed S3A FIXED_POLL=1)  sisa ~196 menit
+      alarm         3.67
+      mitigate      3.67
+      reroute       3.67
+      release       64.75
+      false alarm sebelum serangan: 0
+      attack  14.02
+      attack  rtt=35.4  reply=60/60
+      attack  0.4
+
+>>> [47/95] 18:45:09  S3A_NR_r3  (proposed S3A NO_REROUTE=1)  sisa ~192 menit
+      alarm         6.01
+      mitigate      6.01
+      reroute       -
+      release       62.06
+      false alarm sebelum serangan: 0
+      attack  4.66
+      attack  rtt=67.4  reply=58/60
+      attack  0.5
+
+>>> [48/95] 18:48:30  S3B_B_r3  (baseline S3B )  sisa ~188 menit
+      alarm         2.91
+      mitigate      2.91
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.66
+      attack  rtt=94.3  reply=60/60
+      attack  0.4
+
+>>> [49/95] 18:51:51  S3B_P_r3  (proposed S3B )  sisa ~184 menit
+      alarm         4.09
+      mitigate      4.09
+      reroute       4.09
+      release       62.19
+      false alarm sebelum serangan: 0
+      attack  13.61
+      attack  rtt=33.7  reply=59/60
+      attack  0.5
+
+>>> [50/95] 18:55:12  S3B_NS_r3  (proposed S3B NO_STAGE2=1)  sisa ~180 menit
+      alarm         4.91
+      mitigate      4.91
+      reroute       4.91
+      release       62.84
+      false alarm sebelum serangan: 0
+      attack  1.51
+      attack  rtt=16.9  reply=57/60
+      attack  0.4
+
+>>> [51/95] 18:58:36  S3B_FP_r3  (proposed S3B FIXED_POLL=1)  sisa ~176 menit
+      alarm         4.89
+      mitigate      4.89
+      reroute       4.89
+      release       64.97
+      false alarm sebelum serangan: 0
+      attack  13.33
+      attack  rtt=32.7  reply=58/60
+      attack  0.4
+
+>>> [52/95] 19:01:59  S3B_NR_r3  (proposed S3B NO_REROUTE=1)  sisa ~172 menit
+      alarm         4.90
+      mitigate      4.90
+      reroute       -
+      release       61.95
+      false alarm sebelum serangan: 0
+      attack  4.69
+      attack  rtt=59.1  reply=57/60
+      attack  0.4
+
+>>> [53/95] 19:05:19  S3C_B_r3  (baseline S3C )  sisa ~168 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.48
+      attack  rtt=39.6  reply=58/60
+      attack  89.4
+
+>>> [54/95] 19:08:40  S3C_P_r3  (proposed S3C )  sisa ~164 menit
+      alarm         3.40
+      mitigate      3.40
+      reroute       3.40
+      release       62.74
+      false alarm sebelum serangan: 0
+      attack  14.13
+      attack  rtt=35.3  reply=59/60
+      attack  0.5
+
+>>> [55/95] 19:12:04  S3C_NS_r3  (proposed S3C NO_STAGE2=1)  sisa ~160 menit
+      alarm         3.89
+      mitigate      3.89
+      reroute       3.89
+      release       61.92
+      false alarm sebelum serangan: 0
+      attack  1.22
+      attack  rtt=15.7  reply=59/60
+      attack  0.4
+
+>>> [56/95] 19:15:26  S3C_FP_r3  (proposed S3C FIXED_POLL=1)  sisa ~156 menit
+      alarm         4.16
+      mitigate      4.16
+      reroute       4.16
+      release       64.26
+      false alarm sebelum serangan: 0
+      attack  13.54
+      attack  rtt=34.1  reply=58/60
+      attack  0.4
+
+>>> [57/95] 19:18:48  S3C_NR_r3  (proposed S3C NO_REROUTE=1)  sisa ~152 menit
+      alarm         4.90
+      mitigate      4.90
+      reroute       -
+      release       61.98
+      false alarm sebelum serangan: 0
+      attack  4.62
+      attack  rtt=61.6  reply=60/60
+      attack  0.5
+
+>>> [58/95] 19:22:08  S1_B_r4  (baseline S1 )  sisa ~148 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.74
+      attack  rtt=108.9  reply=60/60
+      attack  0.4
+
+>>> [59/95] 19:25:31  S1_P_r4  (proposed S1 )  sisa ~144 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.80
+      attack  rtt=108.2  reply=59/60
+      attack  0.4
+
+>>> [60/95] 19:28:53  S2_B_r4  (baseline S2 )  sisa ~140 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.61
+      attack  rtt=110.9  reply=60/60
+      attack  0.4
+
+>>> [61/95] 19:32:16  S2_P_r4  (proposed S2 )  sisa ~136 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.40
+      attack  rtt=120.8  reply=58/60
+      attack  0.4
+
+>>> [62/95] 19:35:37  S3A_B_r4  (baseline S3A )  sisa ~132 menit
+      alarm         2.89
+      mitigate      2.89
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.78
+      attack  rtt=118.6  reply=57/60
+      attack  0.5
+
+>>> [63/95] 19:38:59  S3A_P_r4  (proposed S3A )  sisa ~128 menit
+      alarm         3.68
+      mitigate      3.68
+      reroute       3.68
+      release       62.15
+      false alarm sebelum serangan: 0
+      attack  13.68
+      attack  rtt=34.8  reply=60/60
+      attack  0.6
+
+>>> [64/95] 19:42:23  S3A_NS_r4  (proposed S3A NO_STAGE2=1)  sisa ~124 menit
+      alarm         4.89
+      mitigate      4.90
+      reroute       4.89
+      release       62.27
+      false alarm sebelum serangan: 0
+      attack  1.51
+      attack  rtt=16.3  reply=59/60
+      attack  0.4
+
+>>> [65/95] 19:45:45  S3A_FP_r4  (proposed S3A FIXED_POLL=1)  sisa ~120 menit
+      alarm         2.91
+      mitigate      2.91
+      reroute       2.91
+      release       62.99
+      false alarm sebelum serangan: 0
+      attack  13.62
+      attack  rtt=36.2  reply=60/60
+      attack  0.4
+
+>>> [66/95] 19:49:05  S3A_NR_r4  (proposed S3A NO_REROUTE=1)  sisa ~116 menit
+      alarm         4.89
+      mitigate      4.89
+      reroute       -
+      release       62.71
+      false alarm sebelum serangan: 0
+      attack  4.66
+      attack  rtt=65.1  reply=60/60
+      attack  0.4
+
+>>> [67/95] 19:52:27  S3B_B_r4  (baseline S3B )  sisa ~112 menit
+      alarm         4.03
+      mitigate      4.03
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.78
+      attack  rtt=95.1  reply=60/60
+      attack  0.4
+
+>>> [68/95] 19:55:51  S3B_P_r4  (proposed S3B )  sisa ~108 menit
+      alarm         3.86
+      mitigate      3.87
+      reroute       3.87
+      release       61.94
+      false alarm sebelum serangan: 0
+      attack  13.29
+      attack  rtt=31.7  reply=59/60
+      attack  0.4
+
+>>> [69/95] 19:59:13  S3B_NS_r4  (proposed S3B NO_STAGE2=1)  sisa ~104 menit
+      alarm         4.90
+      mitigate      4.90
+      reroute       4.90
+      release       61.95
+      false alarm sebelum serangan: 0
+      attack  1.48
+      attack  rtt=15.6  reply=59/60
+      attack  0.4
+
+>>> [70/95] 20:02:34  S3B_FP_r4  (proposed S3B FIXED_POLL=1)  sisa ~100 menit
+      alarm         2.89
+      mitigate      2.89
+      reroute       2.89
+      release       62.95
+      false alarm sebelum serangan: 0
+      attack  13.61
+      attack  rtt=32.1  reply=60/60
+      attack  0.4
+
+>>> [71/95] 20:05:55  S3B_NR_r4  (proposed S3B NO_REROUTE=1)  sisa ~96 menit
+      alarm         4.40
+      mitigate      4.40
+      reroute       -
+      release       62.44
+      false alarm sebelum serangan: 0
+      attack  4.69
+      attack  rtt=59.8  reply=59/60
+      attack  0.5
+
+>>> [72/95] 20:09:19  S3C_B_r4  (baseline S3C )  sisa ~92 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.48
+      attack  rtt=39.4  reply=56/60
+      attack  90.0
+
+>>> [73/95] 20:12:41  S3C_P_r4  (proposed S3C )  sisa ~88 menit
+      alarm         4.98
+      mitigate      4.98
+      reroute       4.98
+      release       62.06
+      false alarm sebelum serangan: 0
+      attack  13.29
+      attack  rtt=34.1  reply=60/60
+      attack  0.4
+
+>>> [74/95] 20:16:02  S3C_NS_r4  (proposed S3C NO_STAGE2=1)  sisa ~84 menit
+      alarm         5.03
+      mitigate      5.03
+      reroute       5.03
+      release       62.08
+      false alarm sebelum serangan: 0
+      attack  1.51
+      attack  rtt=18.2  reply=59/60
+      attack  0.4
+
+>>> [75/95] 20:19:22  S3C_FP_r4  (proposed S3C FIXED_POLL=1)  sisa ~80 menit
+      alarm         2.98
+      mitigate      2.98
+      reroute       2.98
+      release       63.56
+      false alarm sebelum serangan: 0
+      attack  13.54
+      attack  rtt=36.5  reply=59/60
+      attack  0.4
+
+>>> [76/95] 20:22:45  S3C_NR_r4  (proposed S3C NO_REROUTE=1)  sisa ~76 menit
+      alarm         3.67
+      mitigate      3.67
+      reroute       -
+      release       61.72
+      false alarm sebelum serangan: 0
+      attack  4.69
+      attack  rtt=67.3  reply=60/60
+      attack  0.4
+
+>>> [77/95] 20:26:08  S1_B_r5  (baseline S1 )  sisa ~72 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.78
+      attack  rtt=108.8  reply=59/60
+      attack  0.3
+
+>>> [78/95] 20:29:29  S1_P_r5  (proposed S1 )  sisa ~68 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.76
+      attack  rtt=108.9  reply=59/60
+      attack  0.3
+
+>>> [79/95] 20:32:49  S2_B_r5  (baseline S2 )  sisa ~64 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.50
+      attack  rtt=111.2  reply=57/60
+      attack  0.4
+
+>>> [80/95] 20:36:10  S2_P_r5  (proposed S2 )  sisa ~60 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  2.35
+      attack  rtt=110.7  reply=60/60
+      attack  0.3
+
+>>> [81/95] 20:39:34  S3A_B_r5  (baseline S3A )  sisa ~56 menit
+      alarm         4.06
+      mitigate      4.06
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.76
+      attack  rtt=95.1  reply=60/60
+      attack  0.4
+
+>>> [82/95] 20:42:56  S3A_P_r5  (proposed S3A )  sisa ~52 menit
+      alarm         4.90
+      mitigate      4.90
+      reroute       4.90
+      release       62.03
+      false alarm sebelum serangan: 0
+      attack  13.00
+      attack  rtt=34.8  reply=59/60
+      attack  0.5
+
+>>> [83/95] 20:46:17  S3A_NS_r5  (proposed S3A NO_STAGE2=1)  sisa ~48 menit
+      alarm         4.89
+      mitigate      4.89
+      reroute       4.89
+      release       61.94
+      false alarm sebelum serangan: 0
+      attack  1.51
+      attack  rtt=15.8  reply=58/60
+      attack  0.5
+
+>>> [84/95] 20:49:38  S3A_FP_r5  (proposed S3A FIXED_POLL=1)  sisa ~44 menit
+      alarm         3.91
+      mitigate      3.92
+      reroute       3.92
+      release       64.76
+      false alarm sebelum serangan: 0
+      attack  13.29
+      attack  rtt=33.7  reply=60/60
+      attack  0.4
+
+>>> [85/95] 20:53:01  S3A_NR_r5  (proposed S3A NO_REROUTE=1)  sisa ~40 menit
+      alarm         4.64
+      mitigate      4.64
+      reroute       -
+      release       61.69
+      false alarm sebelum serangan: 0
+      attack  4.64
+      attack  rtt=65.3  reply=59/60
+      attack  0.4
+
+>>> [86/95] 20:56:23  S3B_B_r5  (baseline S3B )  sisa ~36 menit
+      alarm         3.90
+      mitigate      3.90
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.80
+      attack  rtt=93.5  reply=57/60
+      attack  0.4
+
+>>> [87/95] 20:59:45  S3B_P_r5  (proposed S3B )  sisa ~32 menit
+      alarm         4.89
+      mitigate      4.89
+      reroute       4.89
+      release       61.98
+      false alarm sebelum serangan: 0
+      attack  13.01
+      attack  rtt=33.9  reply=60/60
+      attack  0.5
+
+>>> [88/95] 21:03:06  S3B_NS_r5  (proposed S3B NO_STAGE2=1)  sisa ~28 menit
+      alarm         3.85
+      mitigate      3.85
+      reroute       3.85
+      release       61.89
+      false alarm sebelum serangan: 0
+      attack  0.83
+      attack  rtt=15.5  reply=60/60
+      attack  0.4
+
+>>> [89/95] 21:06:29  S3B_FP_r5  (proposed S3B FIXED_POLL=1)  sisa ~24 menit
+      alarm         4.16
+      mitigate      4.16
+      reroute       4.16
+      release       64.25
+      false alarm sebelum serangan: 0
+      attack  13.87
+      attack  rtt=35.6  reply=60/60
+      attack  0.4
+
+>>> [90/95] 21:09:51  S3B_NR_r5  (proposed S3B NO_REROUTE=1)  sisa ~20 menit
+      alarm         4.64
+      mitigate      4.64
+      reroute       -
+      release       61.70
+      false alarm sebelum serangan: 0
+      attack  4.64
+      attack  rtt=59.3  reply=59/60
+      attack  0.5
+
+>>> [91/95] 21:13:13  S3C_B_r5  (baseline S3C )  sisa ~16 menit
+      alarm         -
+      mitigate      -
+      reroute       -
+      release       -
+      false alarm sebelum serangan: 0
+      attack  4.48
+      attack  rtt=40.7  reply=58/60
+      attack  91.1
+
+>>> [92/95] 21:16:34  S3C_P_r5  (proposed S3C )  sisa ~12 menit
+      alarm         4.90
+      mitigate      4.90
+      reroute       4.90
+      release       62.58
+      false alarm sebelum serangan: 0
+      attack  13.01
+      attack  rtt=33.6  reply=60/60
+      attack  0.5
+
+>>> [93/95] 21:19:56  S3C_NS_r5  (proposed S3C NO_STAGE2=1)  sisa ~8 menit
+      alarm         4.87
+      mitigate      4.88
+      reroute       4.88
+      release       63.04
+      false alarm sebelum serangan: 0
+      attack  1.04
+      attack  rtt=17.7  reply=60/60
+      attack  0.5
+
+>>> [94/95] 21:23:19  S3C_FP_r5  (proposed S3C FIXED_POLL=1)  sisa ~4 menit
+      alarm         3.88
+      mitigate      3.88
+      reroute       3.88
+      release       63.97
+      false alarm sebelum serangan: 0
+      attack  13.66
+      attack  rtt=34.5  reply=60/60
+      attack  0.5
+
+>>> [95/95] 21:26:41  S3C_NR_r5  (proposed S3C NO_REROUTE=1)  sisa ~0 menit
+      alarm         4.91
+      mitigate      4.91
+      reroute       -
+      release       61.97
+      false alarm sebelum serangan: 0
+      attack  4.64
+      attack  rtt=62.9  reply=59/60
+      attack  0.5
+
+============================================================
+ SELESAI. Berhasil: 95/95   Durasi: 4j 15m
+ Semua hasil ada di: /home/gns3/sdn_results/<run_id>/
+============================================================

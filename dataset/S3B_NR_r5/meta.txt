@@ -1,0 +1,13 @@
+run_id=S3B_NR_r5
+method=proposed
+scenario=S3B
+extra_env=NO_REROUTE=1
+total_s=180
+attack_start_s=80
+attack_dur_s=30
+t0_epoch=1791321008
+attack_epoch=1791321088.065452491
+client=10.0.0.1 attacker=10.0.0.2 victim=10.0.0.3
+ryu_container=GNS3.Ryu.e28eb18b-07a9-494a-83c8-e0ee11898d50
+ryu_pid=183501
+finished=2026-10-06T21:13:10+00:00

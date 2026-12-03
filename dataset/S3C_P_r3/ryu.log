@@ -1,0 +1,13 @@
+loading app /root/app/sdn_ddos.py
+loading app ryu.controller.ofp_handler
+instantiating app /root/app/sdn_ddos.py of SdnDdos
+Mode: proposed (run S3C_P_r3)
+instantiating app ryu.controller.ofp_handler of OFPHandler
+OVS2 tersambung (16 port)
+OVS4 tersambung (16 port)
+OVS3 tersambung (16 port)
+OVS1 tersambung (16 port)
+Jalur menuju 10.0.0.3 dipindah ke Path B
+[usulan] 10.0.0.2 dibatasi meter ke 10.0.0.3
+Jalur menuju 10.0.0.3 dipindah ke Path A
+[usulan] mitigasi ke 10.0.0.3 dilepas

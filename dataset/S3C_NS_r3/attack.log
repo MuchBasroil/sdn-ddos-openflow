@@ -1,0 +1,5 @@
+23359 packets transmitted, 8992 packets received, 62% packet loss
+round-trip min/avg/max = 8.7/22.4/1041.0 ms
+tt=9.9 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=23346 flags=RA seq=23345 win=0 rtt=9.7 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=23350 flags=RA seq=23349 win=0 rtt=9.2 ms

@@ -1,0 +1,9 @@
+loading app /root/app/sdn_ddos.py
+loading app ryu.controller.ofp_handler
+instantiating app /root/app/sdn_ddos.py of SdnDdos
+Mode: proposed (run S1_P_r3)
+instantiating app ryu.controller.ofp_handler of OFPHandler
+OVS4 tersambung (16 port)
+OVS2 tersambung (16 port)
+OVS3 tersambung (16 port)
+OVS1 tersambung (16 port)

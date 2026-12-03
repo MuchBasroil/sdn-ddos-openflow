@@ -1,0 +1,21 @@
+== Event (detik setelah serangan mulai) ==
+  alarm         4.50
+  confirm       4.50
+  mitigate      4.50
+  reroute       4.50
+  release       62.74
+  benign_shift  -
+  false alarm sebelum serangan: 0
+== Throughput H1 -> korban (Mbit/s) ==
+  pre     4.74
+  attack  13.47
+  post    8.87
+== RTT H1 -> korban (ms) dan reply ==
+  pre     rtt=108.5  reply=142/143
+  attack  rtt=31.9  reply=58/60
+  post    rtt=74.9  reply=133/136
+== CPU ryu-manager (%), 175 sampel ==
+  pre     0.3
+  attack  0.5
+  post    0.4
+== Stats request total: 84 ==

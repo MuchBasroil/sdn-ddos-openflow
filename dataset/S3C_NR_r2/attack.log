@@ -1,0 +1,5 @@
+round-trip min/avg/max = 13.8/61.3/1082.3 ms
+23550 flags=RA seq=23549 win=0 rtt=66.0 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=23553 flags=RA seq=23552 win=0 rtt=66.6 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=23557 flags=RA seq=23556 win=0 rtt=68.9 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=23562 flags=RA seq=23561 win=0 rtt=68.8 ms

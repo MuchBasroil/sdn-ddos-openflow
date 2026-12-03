@@ -1,0 +1,5 @@
+--- 10.0.0.3 hping statistic ---
+20535 packets transmitted, 9609 packets received, 54% packet loss
+round-trip min/avg/max = 11.3/38.8/1050.4 ms
+win=0 rtt=37.7 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=20504 win=0 rtt=33.7 ms
