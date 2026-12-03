@@ -29,7 +29,10 @@ dibandingkan dengan baseline threshold statis per flow. Hasilnya:
 
 ## Topologi
 
-![Topologi](figures/fig1_topologi.png)
+![Topologi di GNS3](figures/screenshot_gns3_canvas.png)
+
+Topologi di GNS3 terdiri dari controller Ryu, switch manajemen (MGMT), empat Open vSwitch,
+dan empat host. Semua node berjalan sebagai container Docker.
 
 - Path A: OVS1 – OVS2 – OVS4, 5 Mbit/s, delay 1 ms. Jalur default sekaligus bottleneck.
 - Path B: OVS1 – OVS3 – OVS4, 15 Mbit/s, delay 5 ms. Jalur alternatif untuk reroute.
