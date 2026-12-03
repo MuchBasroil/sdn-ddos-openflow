@@ -298,6 +298,23 @@ Format tiap sel: S3A / S3B / S3C.
 
 ### 5.2 Langkah
 
+**⓪ Buka topologi di GNS3**
+
+Salin `gns3-project/sdn-ddos.gns3` ke folder proyek GNS3, misalnya
+`~/GNS3/projects/sdn-ddos/`, lalu buka lewat **File → Open project**. Topologinya berisi
+10 node dan 13 link:
+
+| Node | Tipe | Image Docker |
+|:---|:---|:---|
+| Ryu | Docker | `osrg/ryu:latest` (volume `/root/app`) |
+| OVS1–OVS4 | Docker | `gns3/openvswitch:latest` |
+| H1–H4 | Docker | `ipterm-hping:latest` (ipterm + hping3) |
+| MGMT | Ethernet switch | Jaringan manajemen out-of-band |
+
+> [!NOTE]
+> File `.gns3` hanya menyimpan topologi. Image Docker di atas harus sudah tersedia di
+> GNS3 VM. `ipterm-hping` adalah image ipterm yang ditambah `hping3`.
+
 Langkah 1–4 dijalankan di dalam **GNS3 VM**.
 
 **① Pasang controller**
@@ -385,13 +402,14 @@ sdn-ddos-openflow/
 ├── 📁 dataset/                   # log mentah 95 run + _uji_awal/
 ├── 📁 results/                   # per_run.csv, summary_by_condition.csv, improvement.csv
 ├── 📁 figures/                   # grafik hasil, diagram, dokumentasi
-├── 📁 gns3-project/              # file proyek GNS3 ⚠️
+├── 📁 gns3-project/
+│   └── sdn-ddos.gns3             # topologi GNS3 (node, link, layout)
 └── 📁 paper/                     # paper format IEEE (.pdf, .docx)
 ```
 
 > [!WARNING]
-> `configuration/setup_ovs.sh`, `configuration/set_links.sh`, dan file proyek GNS3 belum
-> disertakan. Folder bertanda ⚠️ saat ini hanya berisi placeholder.
+> `configuration/setup_ovs.sh` dan `configuration/set_links.sh` belum disertakan. Folder
+> bertanda ⚠️ saat ini hanya berisi placeholder.
 
 ---
 

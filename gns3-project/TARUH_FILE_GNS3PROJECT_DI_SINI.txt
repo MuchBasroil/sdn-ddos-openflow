@@ -1,1 +1,0 @@
-Letakkan di sini file hasil GNS3: File > Export portable project (.gns3project).
