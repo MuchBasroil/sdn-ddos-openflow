@@ -60,6 +60,17 @@ controller Ryu.
 > controller dibanjiri `packet-in` dan CPU-nya naik ke 90%. Metode usulan menghitung trafik
 > per **tujuan**, bukan per flow, sehingga serangan ini tetap terdeteksi.
 
+## 📄 Paper
+
+> **Lightweight Two-Stage DDoS Detection and Path-Aware Mitigation Using OpenFlow Traffic Statistics in SDN**<br>
+> Muchammad Basroil Billah, Niken Febrinikmah Siharta<br>
+> Master Program in Information Technology, Universitas Pembangunan Nasional "Veteran" Jawa Timur
+
+| Format | File |
+|:---|:---|
+| 📕 PDF | [`paper/Paper_SDN_DDoS_IEEE_final.pdf`](paper/Paper_SDN_DDoS_IEEE_final.pdf) |
+| 📘 Word | [`paper/Paper_SDN_DDoS_IEEE_final.docx`](paper/Paper_SDN_DDoS_IEEE_final.docx) |
+
 ---
 
 ## 📑 Daftar Isi
