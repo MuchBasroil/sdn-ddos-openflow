@@ -73,7 +73,7 @@ controller Ryu.
 7. [Dataset](#7-dataset)
 8. [Konfigurasi Parameter](#8-konfigurasi-parameter)
 9. [Keterbatasan dan Pengembangan](#9-keterbatasan-dan-pengembangan)
-10. [Penulis](#10-penulis)
+10. [Penulis dan Kontribusi](#10-penulis-dan-kontribusi)
 
 ---
 
@@ -454,14 +454,55 @@ Semua parameter didefinisikan sebagai konstanta di bagian atas `controller/sdn_d
 
 ---
 
-## 10. Penulis
+## 10. Penulis dan Kontribusi
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 👤 Muchammad Basroil Billah
+**NIM 26066020003**
+
+**Peran:** Perancang topologi dan lingkungan eksperimen
+
+- 🗺️ Merancang topologi jaringan dua jalur (Path A dan Path B) beserta pengalamatan host
+- 🖧 Membangun lingkungan di GNS3 dan GNS3 VM: container Ryu, Open vSwitch, dan host trafik
+- ⚙️ Mengonfigurasi switch dan link: OpenFlow 1.3, koneksi controller out-of-band, serta kapasitas, delay, dan antrian via `tc netem`
+- 🚀 Menyetel dan mengoptimalkan lingkungan sampai eksperimen berjalan stabil dan hasilnya bisa diulang
+- 📝 Menulis setengah draft jurnal
+
+</td>
+<td width="50%" valign="top">
+
+### 👤 Niken Febrinikmah Siharta
+**NIM 26066020013**
+
+**Peran:** Pengujian dan dokumentasi
+
+- 🧪 Membuat script pengujian: satu run (`run_experiment.sh`), seluruh matriks 95 run (`run_all.sh`), dan pengemasan hasil (`pack_results.sh`)
+- 🔍 Membuat script bukti mitigasi (`bukti.sh`) untuk dump flow table dan meter
+- 📸 Mendokumentasikan eksperimen: tangkapan layar kanvas GNS3, flow table, dan ringkasan run
+- 📝 Menulis setengah draft jurnal
+
+</td>
+</tr>
+</table>
+
+### Ringkasan pembagian kerja
+
+| Bagian pekerjaan | Basroil | Niken |
+|:---|:---:|:---:|
+| Rancangan topologi | ● | |
+| Setup GNS3, OVS, Ryu, dan `tc netem` | ● | |
+| Optimasi lingkungan eksperimen | ● | |
+| Script pengujian (`experiment/`) | | ● |
+| Dokumentasi eksperimen | | ● |
+| Draft jurnal | ◐ | ◐ |
+
+<sub>● dikerjakan penuh · ◐ dibagi rata</sub>
 
 <div align="center">
-
-| Nama | NIM |
-|:---|:---:|
-| **Muchammad Basroil Billah** | 26066020003 |
-| **Niken Febrinikmah Siharta** | 26066020013 |
+<br>
 
 Magister Teknologi Informasi<br>
 Universitas Pembangunan Nasional "Veteran" Jawa Timur
