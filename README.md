@@ -367,6 +367,6 @@ dalam analisis.
 ## Penulis
 
 - Muchammad Basroil Billah (26066020003)
-- Nama Partner Kelompok (NIM)
+- Niken Febrinikmah Siharta (26066020013)
 
 Magister Teknologi Informasi, UPN "Veteran" Jawa Timur.
