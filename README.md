@@ -91,26 +91,17 @@ controller Ryu.
 ## 1. Arsitektur Sistem
 
 <div align="center">
-<img src="figures/fig1_topologi.png" alt="Topologi" width="720">
+<img src="figures/fig1_topologi.png" alt="Topologi jaringan" width="900">
+<br><sub><b>Gambar 1.</b> Topologi eksperimen: 4 Open vSwitch dengan dua jalur (Path A dan Path B) dan controller Ryu out-of-band.</sub>
 </div>
 
-Empat Open vSwitch (OpenFlow 1.3) membentuk **dua jalur** antara sisi klien dan sisi server.
-
-```mermaid
-flowchart LR
-    H1["H1 · Klien sah<br>10.0.0.1"] --> OVS1
-    H2["H2 · Penyerang<br>10.0.0.2"] --> OVS1
-    OVS1 -- "Path A · 5 Mbit/s · 1 ms<br>(default, bottleneck)" --> OVS2 --> OVS4
-    OVS1 -. "Path B · 15 Mbit/s · 5 ms<br>(alternatif)" .-> OVS3 -.-> OVS4
-    OVS4 --> H3["H3 · Korban<br>10.0.0.3"]
-    OVS4 --> H4["H4 · Server kedua<br>10.0.0.4"]
-    C(["Ryu Controller"]) -. "out-of-band<br>192.168.100.0/24" .- OVS1
-```
+<br>
 
 | Komponen | Detail |
 |:---|:---|
 | Switch | 4 × Open vSwitch, OpenFlow 1.3 |
 | Controller | Ryu, satu aplikasi untuk semua varian (`controller/sdn_ddos.py`) |
+| Host | H1 klien sah (10.0.0.1), H2 penyerang (10.0.0.2), H3 korban (10.0.0.3), H4 server kedua (10.0.0.4) |
 | Path A | OVS1 → OVS2 → OVS4, 5 Mbit/s, delay 1 ms (default) |
 | Path B | OVS1 → OVS3 → OVS4, 15 Mbit/s, delay 5 ms (jalur alternatif) |
 | Pembentukan link | `tc netem` (kapasitas, delay, antrian) |
