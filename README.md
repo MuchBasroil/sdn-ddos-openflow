@@ -5,7 +5,8 @@ UPN "Veteran" Jawa Timur.
 
 Muchammad Basroil Billah, Niken Febrinikmah Siharta
 
-Paper: [PDF](paper/Paper_SDN_DDoS_IEEE_final.pdf) · [DOCX](paper/Paper_SDN_DDoS_IEEE_final.docx)
+Paper: [PDF](paper/Paper_SDN_DDoS_IEEE_final.pdf) · [DOCX](paper/Paper_SDN_DDoS_IEEE_final.docx)<br>
+Proposal: [PDF](proposal/MTI_SDN_Proposal_Penelitian_26066020003_Muchammad_Basroil_Billah.pdf)
 
 ## Ringkasan
 
@@ -184,6 +185,7 @@ dataset/        log mentah 95 run, plus uji coba awal di _uji_awal/
 results/        per_run.csv, summary_by_condition.csv, improvement.csv
 figures/        grafik dan gambar untuk paper
 paper/          paper format IEEE
+proposal/       proposal penelitian
 analyze.py      pengolah dataset menjadi tabel dan grafik
 ```
 
