@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
 sdn_ddos.py
-Adaptive Two-Stage DDoS Detection and Path-Aware Mitigation
-Using OpenFlow Traffic Statistics.
+Lightweight Two-Stage DDoS Detection and Path-Aware Mitigation
+Using OpenFlow Traffic Statistics in SDN.
 
 Satu aplikasi Ryu untuk baseline dan metode usulan, dipilih lewat
 environment variable saat menjalankan ryu-manager:

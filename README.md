@@ -209,6 +209,7 @@ topologi ini.
 
 | Pekerjaan | Basroil | Niken |
 |---|---|---|
+| Perancangan proposal | ✓ | ✓ |
 | Rancangan topologi | ✓ | |
 | Setup dan optimasi lingkungan (GNS3, OVS, Ryu, tc netem) | ✓ | |
 | Script pengujian (`experiment/`) | | ✓ |
