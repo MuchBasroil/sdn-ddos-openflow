@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ Adaptive Two-Stage DDoS Detection<br>and Path-Aware Mitigation on SDN
+# 🛡️ Lightweight Two-Stage DDoS Detection and Path-Aware<br>Mitigation Using OpenFlow Traffic Statistics in SDN
 
 **Deteksi DDoS ringan dua tahap berbasis statistik trafik OpenFlow,<br>
 dengan mitigasi path-aware menggunakan OpenFlow meter dan reroute.**
