@@ -498,6 +498,7 @@ Semua parameter didefinisikan sebagai konstanta di bagian atas `controller/sdn_d
 - 🖧 Membangun lingkungan di GNS3 dan GNS3 VM: container Ryu, Open vSwitch, dan host trafik
 - ⚙️ Mengonfigurasi switch dan link: OpenFlow 1.3, koneksi controller out-of-band, serta kapasitas, delay, dan antrian via `tc netem`
 - 🚀 Menyetel dan mengoptimalkan lingkungan sampai eksperimen berjalan stabil dan hasilnya bisa diulang
+- 🤝 Bersama Niken: controller Ryu (`sdn_ddos.py`) dan analisis hasil (`analyze.py`)
 - 📝 Menulis setengah draft jurnal
 
 </td>
@@ -511,6 +512,7 @@ Semua parameter didefinisikan sebagai konstanta di bagian atas `controller/sdn_d
 - 🧪 Membuat script pengujian: satu run (`run_experiment.sh`), seluruh matriks 95 run (`run_all.sh`), dan pengemasan hasil (`pack_results.sh`)
 - 🔍 Membuat script bukti mitigasi (`bukti.sh`) untuk dump flow table dan meter
 - 📸 Mendokumentasikan eksperimen: tangkapan layar kanvas GNS3, flow table, dan ringkasan run
+- 🤝 Bersama Basroil: controller Ryu (`sdn_ddos.py`) dan analisis hasil (`analyze.py`)
 - 📝 Menulis setengah draft jurnal
 
 </td>
@@ -526,9 +528,11 @@ Semua parameter didefinisikan sebagai konstanta di bagian atas `controller/sdn_d
 | Optimasi lingkungan eksperimen | ● | |
 | Script pengujian (`experiment/`) | | ● |
 | Dokumentasi eksperimen | | ● |
+| Controller Ryu: deteksi dan mitigasi (`sdn_ddos.py`) | ◐ | ◐ |
+| Analisis hasil dan grafik (`analyze.py`) | ◐ | ◐ |
 | Draft jurnal | ◐ | ◐ |
 
-<sub>● dikerjakan penuh · ◐ dibagi rata</sub>
+<sub>● dikerjakan penuh · ◐ dikerjakan berdua</sub>
 
 <div align="center">
 <br>
