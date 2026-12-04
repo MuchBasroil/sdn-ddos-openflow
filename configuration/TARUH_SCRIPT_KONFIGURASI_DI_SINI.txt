@@ -1,1 +1,0 @@
-Folder ini untuk setup_ovs.sh dan set_links.sh (konfigurasi 4 OVS dan tc netem).

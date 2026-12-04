@@ -143,7 +143,8 @@ Kebutuhan:
 
 - GNS3 dan GNS3 VM.
 - Image Docker `osrg/ryu`, `gns3/openvswitch`, dan `ipterm-hping` (ipterm yang ditambah
-  `hping3`).
+  `hping3`). Image `ipterm-hping` dibuat dari `docker/Dockerfile` dengan
+  `docker build -t ipterm-hping:latest docker/`.
 - Python 3. `matplotlib` hanya diperlukan untuk membuat grafik.
 
 Buka `gns3-project/sdn-ddos.gns3` di GNS3 lewat File → Open project, lalu nyalakan semua
@@ -175,13 +176,16 @@ Tabel dan grafik di `results/` dan `figures/` dibuat dengan:
 python3 analyze.py --data dataset --out results --fig figures
 ```
 
-`configuration/setup_ovs.sh` dan `configuration/set_links.sh` belum ada di repositori ini.
+> Catatan: `configuration/setup_ovs.sh` dan `configuration/set_links.sh` disusun ulang setelah
+> eksperimen selesai karena script aslinya tidak tersimpan. Isinya mengikuti topologi di
+> `controller/sdn_ddos.py` dan `gns3-project/sdn-ddos.gns3`, tetapi belum diuji ulang.
 
 ## Isi Repositori
 
 ```
 controller/     aplikasi Ryu (sdn_ddos.py) dan forwarding dasar (fwd_base.py)
 configuration/  script konfigurasi OVS dan tc netem
+docker/         Dockerfile image host ipterm-hping
 experiment/     run_experiment.sh, run_all.sh, pack_results.sh, bukti.sh
 gns3-project/   topologi GNS3
 dataset/        log mentah 95 run, plus uji coba awal di _uji_awal/
