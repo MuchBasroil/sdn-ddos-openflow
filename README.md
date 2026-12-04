@@ -53,15 +53,17 @@ Baseline dan metode usulan ada dalam satu aplikasi Ryu,
 600 pps membuat sumbernya di-drop selama 60 s.
 
 **Tahap 1.** Total pps ke setiap tujuan dibandingkan dengan threshold μ + 3σ. Nilai μ dan σ
-dihitung dengan EWMA (α = 0,2) setelah warmup 60 s. Alarm menyala jika threshold terlewati
-dua kali polling berturut-turut.
+dihitung dengan EWMA (α = 0,2). Selama 60 s pertama (warmup), EWMA hanya belajar dan alarm
+belum bisa menyala. Setelah itu, alarm menyala jika threshold terlewati dua kali polling
+berturut-turut.
 
 **Tahap 2.** Tahap ini hanya berjalan saat ada alarm. Sumber dianggap penyerang jika porsinya
 lebih dari 50% trafik ke korban dan rata-rata ukuran paketnya di bawah 300 byte. Jika tidak
 ada sumber yang memenuhi syarat itu, kenaikan trafik dianggap sah, misalnya flash crowd.
 
 **Mitigasi.** Penyerang dibatasi meter 100 kbps di OVS1, dan rute ke korban dipindahkan ke
-Path B. Mitigasi dilepas setelah laju penyerang berada di bawah 50 pps selama 30 s.
+Path B. Mitigasi dilepas setelah laju penyerang berada di bawah 50 pps selama 30 s. Saat
+dilepas, meter dihapus dan rute ke korban dikembalikan ke Path A.
 
 **Polling adaptif.** Interval polling 5 s saat jaringan tenang dan 1 s saat ada alarm atau
 mitigasi aktif.
@@ -111,10 +113,11 @@ berlangsung (t = 80–110 s). SD dan 95% CI ada di
 | ![Throughput](figures/throughput_attack.png) | ![RTT](figures/rtt_attack.png) |
 | ![CPU](figures/cpu_attack.png) | ![Delay deteksi](figures/detection_delay.png) |
 
-Baseline gagal pada S3C karena setiap paket dengan port acak membentuk flow baru, sehingga
-laju per flow tidak pernah melewati 600 pps. Di saat yang sama, controller dibanjiri
-`packet-in`. Metode usulan menjumlahkan trafik per tujuan, sehingga pola ini tetap
-terdeteksi. Sebagai gantinya, deteksi metode usulan sekitar 1 s lebih lambat karena syarat
+Baseline gagal pada S3C karena flow baseline dibedakan per port tujuan. Setiap paket dengan
+port acak membentuk flow baru, sehingga laju per flow tidak pernah melewati 600 pps, dan
+setiap flow baru memicu `packet-in` ke controller. Metode usulan memasang flow per pasangan
+sumber dan tujuan, lalu menjumlahkan trafik per tujuan. Karena itu, pola ini tetap terdeteksi
+dan controller tidak dibanjiri `packet-in`. Sebagai gantinya, deteksi metode usulan sekitar 1 s lebih lambat karena syarat
 dua polling berturut-turut.
 
 ### Ablation
@@ -149,7 +152,7 @@ Kebutuhan:
 
 Buka `gns3-project/sdn-ddos.gns3` di GNS3 lewat File → Open project, lalu nyalakan semua
 node. File ini hanya berisi topologi, jadi image Docker di atas harus sudah tersedia di
-GNS3 VM. Perintah berikut dijalankan di GNS3 VM:
+GNS3 VM. Perintah berikut dijalankan di GNS3 VM, dari folder root repositori:
 
 ```bash
 # salin controller ke container Ryu
@@ -163,6 +166,7 @@ docker exec -i <container-Ryu> sh -c 'cat > /root/app/sdn_ddos.py' < controller/
 ./experiment/run_experiment.sh uji proposed S3A
 
 # seluruh 95 run (sekitar 5,5 jam); run yang sudah selesai akan dilewati
+mkdir -p ~/sdn_results
 nohup ./experiment/run_all.sh > ~/sdn_results/console.log 2>&1 &
 ```
 
@@ -203,7 +207,8 @@ Setiap folder run di `dataset/` berisi:
 - `stats.csv`: statistik setiap polling.
 - `iperf.json` dan `ping.log`: trafik klien sah.
 - `cpu_host.csv`: penggunaan CPU controller.
-- `attack.log`: output hping3.
+- `attack.log` (S3) atau `flash.log` (S2): output hping3 atau iperf3 dari H2. S1 tidak
+  punya file ini.
 - `ryu.log`: log controller.
 - `summary.txt`: ringkasan per fase.
 
