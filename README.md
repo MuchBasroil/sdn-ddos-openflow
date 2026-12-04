@@ -146,17 +146,22 @@ Kebutuhan:
 
 - GNS3 dan GNS3 VM.
 - Image Docker `osrg/ryu`, `gns3/openvswitch`, dan `ipterm-hping` (ipterm yang ditambah
-  `hping3`). Image `ipterm-hping` dibuat dari `docker/Dockerfile` dengan
+  `hping3`). Image `ipterm-hping` dibuat di GNS3 VM dari `docker/Dockerfile` dengan
   `docker build -t ipterm-hping:latest docker/`.
+- Akses `sudo` di GNS3 VM, karena `set_links.sh` memakai `sudo nsenter`.
 - Python 3. `matplotlib` hanya diperlukan untuk membuat grafik.
 
 Buka `gns3-project/sdn-ddos.gns3` di GNS3 lewat File → Open project, lalu nyalakan semua
 node. File ini hanya berisi topologi, jadi image Docker di atas harus sudah tersedia di
-GNS3 VM. Perintah berikut dijalankan di GNS3 VM, dari folder root repositori:
+GNS3 VM. Perintah berikut dijalankan di GNS3 VM:
 
 ```bash
+git clone https://github.com/MuchBasroil/sdn-ddos-openflow.git
+cd sdn-ddos-openflow
+
 # salin controller ke container Ryu
-docker exec -i <container-Ryu> sh -c 'cat > /root/app/sdn_ddos.py' < controller/sdn_ddos.py
+RYU=$(docker ps --format '{{.Names}}' | grep '^GNS3\.Ryu\.')
+docker exec -i "$RYU" sh -c 'cat > /root/app/sdn_ddos.py' < controller/sdn_ddos.py
 
 # konfigurasi switch dan link
 ./configuration/setup_ovs.sh
