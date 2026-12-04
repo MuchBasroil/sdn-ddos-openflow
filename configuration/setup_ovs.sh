@@ -8,7 +8,7 @@
 # CATATAN: script ini disusun ulang setelah eksperimen selesai. Script
 # asli yang dipakai saat 95 run tidak tersimpan. Isinya mengikuti
 # topologi di controller/sdn_ddos.py (dpid 1-4, nama port, IP host) dan
-# file .gns3. Belum diuji ulang.
+# file .gns3, dan sudah diuji ulang pada 4 Desember 2026.
 #
 # Pemakaian:
 #   ./setup_ovs.sh                 # IP controller dideteksi dari Ryu eth0

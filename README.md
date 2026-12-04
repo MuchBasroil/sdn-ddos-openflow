@@ -182,7 +182,10 @@ python3 analyze.py --data dataset --out results --fig figures
 
 > Catatan: `configuration/setup_ovs.sh` dan `configuration/set_links.sh` disusun ulang setelah
 > eksperimen selesai karena script aslinya tidak tersimpan. Isinya mengikuti topologi di
-> `controller/sdn_ddos.py` dan `gns3-project/sdn-ddos.gns3`, tetapi belum diuji ulang.
+> `controller/sdn_ddos.py` dan `gns3-project/sdn-ddos.gns3`, dan sudah diuji ulang pada
+> 4 Desember 2026. Run uji S1 dan S3A dengan kedua script ini menghasilkan throughput, RTT,
+> dan jumlah stats request yang setara dengan dataset. `set_links.sh` menjalankan `tc` dari
+> GNS3 VM lewat `sudo nsenter`, karena image Open vSwitch tidak memuat `tc`.
 
 ## Isi Repositori
 
