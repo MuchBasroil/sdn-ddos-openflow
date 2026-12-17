@@ -7,7 +7,8 @@ Muchammad Basroil Billah, Niken Febrinikmah Siharta
 
 Paper: [PDF](paper/Paper_SDN_DDoS_IEEE_final.pdf) · [DOCX](paper/Paper_SDN_DDoS_IEEE_final.docx)<br>
 Proposal: [PDF](proposal/MTI_ITI_Proposal_Penelitian_26066020003_Muchammad_Basroil_Billah.pdf) · [DOCX](proposal/MTI_ITI_Proposal_Penelitian_26066020003_Muchammad_Basroil_Billah.docx)<br>
-Presentasi: [PPTX](presentasi/Presentasi_ETS_DDoS_SDN.pptx)
+Presentasi: [PPTX](presentasi/Presentasi_ETS_DDoS_SDN.pptx)<br>
+Video demo: [YouTube](https://www.youtube.com/watch?v=eYCqYrKan8o)
 
 ## Ringkasan
 
