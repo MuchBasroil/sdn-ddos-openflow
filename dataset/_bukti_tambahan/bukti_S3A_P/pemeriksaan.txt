@@ -1,0 +1,10 @@
+  [ok]    run eksperimen selesai (kode 0)
+  [ok]    capture/H2_penyerang.pcap: 27214 paket
+  [ok]    capture/H3_korban.pcap: 198879 paket
+  [ok]    capture/Ryu_openflow.pcap: 1643 paket
+  [ok]    memory.csv: 180 sampel memori controller
+  [ok]    flowtable/1_sebelum_serangan.txt
+  [ok]    flowtable/2_saat_serangan.txt
+  [ok]    flowtable/3_setelah_serangan.txt
+  [ok]    meter penyerang terekam saat serangan
+  Memori ryu-manager: rata-rata 38.5 MB, maksimum 38.5 MB

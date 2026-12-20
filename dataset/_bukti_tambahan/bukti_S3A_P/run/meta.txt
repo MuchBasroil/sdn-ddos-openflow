@@ -1,0 +1,13 @@
+run_id=bukti_S3A_P
+method=proposed
+scenario=S3A
+extra_env=
+total_s=180
+attack_start_s=80
+attack_dur_s=30
+t0_epoch=1797796754
+attack_epoch=1797796834.098569659
+client=10.0.0.1 attacker=10.0.0.2 victim=10.0.0.3
+ryu_container=GNS3.Ryu.4f77e282-f028-4b1f-90a5-7775ca4f275b
+ryu_pid=12875
+finished=2026-12-20T20:02:16+00:00

@@ -122,6 +122,48 @@ sumber dan tujuan, lalu menjumlahkan trafik per tujuan. Karena itu, pola ini tet
 dan controller tidak dibanjiri `packet-in`. Sebagai gantinya, deteksi metode usulan sekitar 1 s lebih lambat karena syarat
 dua polling berturut-turut.
 
+### Persentase perubahan metode usulan terhadap baseline
+
+Dihitung dari rata-rata 5 run selama serangan, (usulan − baseline) / baseline. Sumber:
+[`results/improvement.csv`](results/improvement.csv). Untuk throughput, nilai positif berarti
+lebih baik. Untuk RTT, CPU, dan delay, nilai negatif berarti lebih baik.
+
+| Skenario | Throughput | RTT | CPU controller | Delay deteksi |
+|---|---|---|---|---|
+| S1 | +0,6% | +4,4% | −15,8% | – |
+| S2 | −0,6% | +1,8% | −15,8% | – |
+| S3A | **+177,6%** | **−64,0%** | +33,3% | +25,4% |
+| S3B | **+179,4%** | **−65,9%** | +27,8% | +36,1% |
+| S3C | **+204,3%** | −14,2% | **−99,5%** | baseline tidak mendeteksi |
+
+Jumlah permintaan statistik per run turun 59,8% saat jaringan normal (37 dibanding 92), tetapi
+hanya 7,6% pada S3C (85 dibanding 92), karena polling menjadi 1 s selama mitigasi aktif.
+
+### Kondisi saat metode usulan tidak unggul
+
+- **Deteksi lebih lambat pada serangan yang mudah.** Pada S3A dan S3B, baseline mendeteksi
+  25–36% lebih cepat (3,42 ± 0,76 s dibanding 4,29 ± 1,42 s, dan 3,27 ± 0,96 s dibanding
+  4,45 ± 0,58 s). Penyebabnya, Tahap 1 menunggu dua polling berturut-turut di atas threshold,
+  dan interval polling saat tenang adalah 5 s. Varian polling tetap (FP) memangkas selisih
+  ini sekitar 0,6–0,7 s, dengan biaya permintaan statistik yang lebih banyak.
+- **CPU sedikit lebih tinggi pada S3A dan S3B.** CPU naik 28–33% dibanding baseline karena
+  Tahap 2, pemasangan meter, reroute, dan polling 1 s. Nilai absolutnya tetap kecil (0,46–0,56%
+  dibanding 0,36–0,42%).
+- **Tidak ada keuntungan saat flash crowd (S2).** Throughput H1 turun ke sekitar 2,5 Mbit/s
+  pada kedua metode. Metode usulan dengan benar tidak memitigasi trafik sah, tetapi juga tidak
+  memindahkan rute, sehingga Path B yang lebih lega tidak dimanfaatkan.
+- **RTT dan loss pada S1 tidak lebih baik.** RTT rata-rata 4,4% lebih tinggi, tetapi angka
+  ini ditarik oleh satu run (`S1_P_r1`, 130,9 ms). Empat run lainnya 107,5–108,9 ms, sama
+  dengan baseline. Loss 2,0% dibanding 0,33% setara dengan selisih sekitar satu ping dari 60,
+  dan masih berada dalam rentang SD (±0,75 dan ±1,39). Jadi tidak ada perbedaan yang berarti
+  saat jaringan normal.
+- **Peningkatan RTT pada S3C kecil (−14,2%).** RTT baseline pada S3C sudah rendah (40,1 ms),
+  jauh di bawah S3A dan S3B, sehingga ruang perbaikannya sempit.
+- **Bergantung pada Tahap 2.** Tanpa Tahap 2, klien sah ikut dibatasi dan throughput-nya
+  jatuh ke sekitar 1,1 Mbit/s (lihat Ablation). Pada serangan terdistribusi dengan banyak
+  sumber kecil, porsi tiap sumber bisa di bawah ambang 50%, sehingga Tahap 2 berisiko tidak
+  menemukan penyerang. Kondisi ini belum diuji (lihat Keterbatasan).
+
 ### Ablation
 
 Nilai ditulis untuk S3A / S3B / S3C.
@@ -181,6 +223,17 @@ Hasil setiap run tersimpan di `~/sdn_results/<run_id>/`. Gunakan `pack_results.s
 mengemas semua hasil. Untuk melihat flow table dan meter saat mitigasi aktif, jalankan
 `bukti.sh` di terminal kedua selama sebuah run berjalan.
 
+Untuk merekam bukti yang lebih lengkap dalam satu run (capture paket untuk Wireshark, memori
+controller, dan flow table sebelum, saat, dan sesudah serangan), jalankan:
+
+```bash
+bash experiment/bukti_lengkap.sh --siapkan   # pasang controller, OVS, netem
+bash experiment/bukti_lengkap.sh             # S3A metode usulan, sekitar 4 menit
+```
+
+Contoh hasilnya ada di [`dataset/_bukti_tambahan/`](dataset/_bukti_tambahan/). Run ini bukan
+bagian dari 95 run.
+
 Tabel dan grafik di `results/` dan `figures/` dibuat dengan:
 
 ```bash
@@ -200,9 +253,10 @@ python3 analyze.py --data dataset --out results --fig figures
 controller/     aplikasi Ryu (sdn_ddos.py) dan forwarding dasar (fwd_base.py)
 configuration/  script konfigurasi OVS dan tc netem
 docker/         Dockerfile image host ipterm-hping
-experiment/     run_experiment.sh, run_all.sh, pack_results.sh, bukti.sh
+experiment/     run_experiment.sh, run_all.sh, pack_results.sh, bukti.sh, bukti_lengkap.sh
 gns3-project/   topologi GNS3
-dataset/        log mentah 95 run, plus uji coba awal di _uji_awal/
+dataset/        log mentah 95 run, uji coba awal di _uji_awal/, dan bukti tambahan
+                (pcap, memori, flow table) di _bukti_tambahan/
 results/        per_run.csv, summary_by_condition.csv, improvement.csv
 figures/        grafik dan gambar untuk paper
 paper/          paper format IEEE

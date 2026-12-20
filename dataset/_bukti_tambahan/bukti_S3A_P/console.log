@@ -1,0 +1,61 @@
+============================================================
+ RUN_ID   : bukti_S3A_P
+ METHOD   : proposed   SCENARIO: S3A   EXTRA: (none)
+ Ryu      : GNS3.Ryu.4f77e282-f028-4b1f-90a5-7775ca4f275b
+ H1(cli)  : GNS3.H1.4f77e282-f028-4b1f-90a5-7775ca4f275b
+ H2(atk)  : GNS3.H2.4f77e282-f028-4b1f-90a5-7775ca4f275b
+ H3(vic)  : GNS3.H3.4f77e282-f028-4b1f-90a5-7775ca4f275b
+============================================================
+[1] Menyiapkan controller...
+[2] Menjalankan ryu-manager (proposed)...
+[3] Menunggu 4 OVS tersambung .0 .0 .0 .0 .0 .1 .2 .3 .4
+[4] PID ryu-manager: 12875 (ryu-manager)
+[5] T0=1797796754  mulai iperf3 + ping (H1 -> korban), durasi 180s
+[6] t=80s (epoch 1797796834)  serangan: S3A
+[7] Menunggu iperf3 selesai...
+[8] Menghentikan controller dan server...
+[9] Mengumpulkan hasil ke /home/gns3/sdn_results/bukti_S3A_P
+============================================================
+ SELESAI. Isi /home/gns3/sdn_results/bukti_S3A_P :
+total 200
+drwxrwxr-x 2 gns3 gns3   4096 Dec 20 20:02 .
+drwxrwxr-x 6 gns3 gns3   4096 Dec 20 19:58 ..
+-rw-rw-r-- 1 gns3 gns3    400 Dec 20 20:01 attack.log
+-rw-rw-r-- 1 gns3 gns3   4339 Dec 20 20:02 cpu_host.csv
+-rw-rw-r-- 1 gns3 gns3    535 Dec 20 20:02 events.csv
+-rw-rw-r-- 1 gns3 gns3 109997 Dec 20 20:02 iperf.json
+-rw-rw-r-- 1 gns3 gns3    318 Dec 20 20:02 meta.txt
+-rw-rw-r-- 1 gns3 gns3  27369 Dec 20 20:02 ping.log
+-rw-rw-r-- 1 gns3 gns3    481 Dec 20 20:02 ryu.log
+-rw-rw-r-- 1 gns3 gns3  22212 Dec 20 20:02 stats.csv
+-rw-rw-r-- 1 gns3 gns3    535 Dec 20 20:02 summary.txt
+------------------------------------------------------------
+== Event (detik setelah serangan mulai) ==
+  alarm         4.07
+  confirm       4.07
+  mitigate      4.08
+  reroute       4.08
+  release       62.19
+  benign_shift  -
+  false alarm sebelum serangan: 0
+== Throughput H1 -> korban (Mbit/s) ==
+  pre     4.77
+  attack  13.07
+  post    9.06
+== RTT H1 -> korban (ms) dan reply ==
+  pre     rtt=106.3  reply=138/140
+  attack  rtt=36.0  reply=60/60
+  post    rtt=73.9  reply=138/139
+== CPU ryu-manager (%), 173 sampel ==
+  pre     0.3
+  attack  0.6
+  post    0.5
+== Stats request total: 85 ==
+------------------------------------------------------------
+ Statistik serangan (hping3/iperf3 H2):
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=18822 win=0 rtt=32.2 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=18825 win=0 rtt=27.4 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=18828 win=0 rtt=30.3 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=18831 win=0 rtt=31.1 ms
+len=40 ip=10.0.0.3 ttl=64 DF id=0 sport=80 flags=RA seq=18834 win=0 rtt=35.3 ms
+============================================================

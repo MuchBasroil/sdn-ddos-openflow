@@ -1,0 +1,105 @@
+# bukti_S3A_P  fase=2_saat_serangan  t=84 s  2026-12-20T20:00:38+00:00
+
+===== OVS1 dump-flows =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=0.315s, table=0, n_packets=201, n_bytes=10854, priority=25,ip,nw_src=10.0.0.2,nw_dst=10.0.0.3 actions=meter:102,output:5
+ cookie=0x0, duration=0.288s, table=0, n_packets=13, n_bytes=19682, idle_timeout=10, priority=20,ip,nw_src=10.0.0.1,nw_dst=10.0.0.3 actions=output:5
+ cookie=0x0, duration=0.315s, table=0, n_packets=2, n_bytes=84, priority=20,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=0.315s, table=0, n_packets=117, n_bytes=175722, priority=15,ip,in_port=2 actions=CONTROLLER:65535
+ cookie=0x0, duration=0.315s, table=0, n_packets=1, n_bytes=54, priority=15,ip,in_port=3 actions=CONTROLLER:65535
+ cookie=0x0, duration=0.315s, table=0, n_packets=19572, n_bytes=1319428, priority=10,ip,nw_dst=10.0.0.1 actions=output:2
+ cookie=0x0, duration=0.315s, table=0, n_packets=2295, n_bytes=123930, priority=10,ip,nw_dst=10.0.0.2 actions=output:3
+ cookie=0x0, duration=0.315s, table=0, n_packets=0, n_bytes=0, priority=10,ip,nw_dst=10.0.0.3 actions=output:5
+ cookie=0x0, duration=0.315s, table=0, n_packets=0, n_bytes=0, priority=10,ip,nw_dst=10.0.0.4 actions=output:4
+
+===== OVS1 dump-ports =====
+OFPST_PORT reply (OF1.3) (xid=0x2): 5 ports
+  port  4: rx pkts=22133, bytes=1459978, drop=1, errs=0, frame=0, over=0, crc=0
+           tx pkts=37052, bytes=52470747, drop=0, errs=0, coll=0
+           duration=897.666s
+  port LOCAL: rx pkts=13, bytes=1006, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=0, bytes=0, drop=0, errs=0, coll=0
+           duration=897.668s
+  port  2: rx pkts=35130, bytes=52911699, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=19715, bytes=1329430, drop=0, errs=0, coll=0
+           duration=897.667s
+  port  5: rx pkts=13, bytes=1006, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=413, bytes=424150, drop=0, errs=0, coll=0
+           duration=897.667s
+  port  3: rx pkts=2619, bytes=141758, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=2434, bytes=131746, drop=0, errs=0, coll=0
+           duration=897.666s
+
+===== OVS2 dump-flows =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=89.911s, table=0, n_packets=19729, n_bytes=1330230, priority=10,ip,nw_dst=10.0.0.1 actions=output:2
+ cookie=0x0, duration=89.911s, table=0, n_packets=2441, n_bytes=131814, priority=10,ip,nw_dst=10.0.0.2 actions=output:2
+ cookie=0x0, duration=89.911s, table=0, n_packets=37039, n_bytes=52469741, priority=10,ip,nw_dst=10.0.0.3 actions=output:3
+ cookie=0x0, duration=89.911s, table=0, n_packets=0, n_bytes=0, priority=10,ip,nw_dst=10.0.0.4 actions=output:3
+
+===== OVS2 dump-ports =====
+OFPST_PORT reply (OF1.3) (xid=0x2): 3 ports
+  port LOCAL: rx pkts=13, bytes=1006, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=0, bytes=0, drop=0, errs=0, coll=0
+           duration=897.833s
+  port  2: rx pkts=37052, bytes=52470747, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=22285, bytes=1469310, drop=0, errs=0, coll=0
+           duration=897.833s
+  port  3: rx pkts=22286, bytes=1469376, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=37052, bytes=52470747, drop=0, errs=0, coll=0
+           duration=897.832s
+
+===== OVS3 dump-flows =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=88.922s, table=0, n_packets=0, n_bytes=0, priority=10,ip,nw_dst=10.0.0.1 actions=output:2
+ cookie=0x0, duration=88.922s, table=0, n_packets=0, n_bytes=0, priority=10,ip,nw_dst=10.0.0.2 actions=output:2
+ cookie=0x0, duration=88.922s, table=0, n_packets=601, n_bytes=667598, priority=10,ip,nw_dst=10.0.0.3 actions=output:3
+ cookie=0x0, duration=88.922s, table=0, n_packets=0, n_bytes=0, priority=10,ip,nw_dst=10.0.0.4 actions=output:3
+
+===== OVS3 dump-ports =====
+OFPST_PORT reply (OF1.3) (xid=0x2): 3 ports
+  port LOCAL: rx pkts=13, bytes=1006, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=0, bytes=0, drop=0, errs=0, coll=0
+           duration=897.390s
+  port  2: rx pkts=1199, bytes=1403890, drop=1, errs=0, frame=0, over=0, crc=0
+           tx pkts=13, bytes=1006, drop=0, errs=0, coll=0
+           duration=897.390s
+  port  3: rx pkts=13, bytes=1006, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=1201, bytes=1404066, drop=0, errs=0, coll=0
+           duration=897.390s
+
+===== OVS4 dump-flows =====
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x0, duration=1.271s, table=0, n_packets=5, n_bytes=210, priority=20,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=1.271s, table=0, n_packets=19883, n_bytes=1340426, priority=10,ip,nw_dst=10.0.0.1 actions=output:2
+ cookie=0x0, duration=1.271s, table=0, n_packets=2549, n_bytes=137646, priority=10,ip,nw_dst=10.0.0.2 actions=output:2
+ cookie=0x0, duration=1.271s, table=0, n_packets=38100, n_bytes=53708263, priority=10,ip,nw_dst=10.0.0.3 actions=output:4
+ cookie=0x0, duration=1.271s, table=0, n_packets=0, n_bytes=0, priority=10,ip,nw_dst=10.0.0.4 actions=output:5
+
+===== OVS4 dump-ports =====
+OFPST_PORT reply (OF1.3) (xid=0x2): 5 ports
+  port  4: rx pkts=22712, bytes=1495488, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=38681, bytes=54418897, drop=0, errs=0, coll=0
+           duration=897.443s
+  port LOCAL: rx pkts=13, bytes=1006, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=0, bytes=0, drop=0, errs=0, coll=0
+           duration=897.446s
+  port  2: rx pkts=37047, bytes=52470321, drop=2, errs=0, frame=0, over=0, crc=0
+           tx pkts=22701, bytes=1494854, drop=0, errs=0, coll=0
+           duration=897.444s
+  port  5: rx pkts=13, bytes=1046, drop=0, errs=0, frame=0, over=0, crc=0
+           tx pkts=13, bytes=1006, drop=0, errs=0, coll=0
+           duration=897.445s
+  port  3: rx pkts=1638, bytes=1951812, drop=1, errs=0, frame=0, over=0, crc=0
+           tx pkts=13, bytes=1006, drop=0, errs=0, coll=0
+           duration=897.445s
+
+===== OVS1 dump-meters =====
+OFPST_METER_CONFIG reply (OF1.3) (xid=0x2):
+meter=102 kbps bands=
+type=drop rate=100
+
+===== OVS1 meter-stats =====
+OFPST_METER reply (OF1.3) (xid=0x2):
+meter:102 flow_count:1 packet_in_count:999 byte_in_count:53946 duration:1.728s bands:
+0: packet_count:578 byte_count:31212
